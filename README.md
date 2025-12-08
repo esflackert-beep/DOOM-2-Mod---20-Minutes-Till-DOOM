@@ -29,6 +29,15 @@ Audio: Custom rock soundtrack (because metal is mandatory)
 
 
 📥 INSTALLATION & DEPLOYMENT
+
+You will need to create a batch containing:
+@echo off
+cd "C:\Users\Admin\path to your DOOM GZ directory"
+gzdoom.exe -iwad "C:\path to your DOOM2.WAD" -file "C:\path to \20MtD.wad" +map MAP01
+pause
+
+Template included in .zp file.
+
 REQUIREMENTS:
 
 GZDoom - Download here
